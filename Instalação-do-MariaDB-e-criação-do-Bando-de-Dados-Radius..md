@@ -1,9 +1,12 @@
 ><h1>Em construção - Ainda em Portugês</h1>
 # Sumário
  </summary>
-      <ul class="list-style-none mx-4 px-1">
-<li class="my-2" style="padding-left: 24px;">
-        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[Comando para instalação via Ports:](### Comando para instalação via Ports:)">Comando para instalação via Ports</a>
+     
+
+ <ul class="list-style-none mx-4 px-1">
+</li>
+      <li class="my-2" style="padding-left: 24px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/herculesrocha/HelpFreeBSD/wiki/Instala%C3%A7%C3%A3o-do-MariaDB-e-cria%C3%A7%C3%A3o-do-Bando-de-Dados-Radius.#logar-no-mysql](view-source:https://github.com/herculesrocha/HelpFreeBSD/wiki/Instala%C3%A7%C3%A3o-do-MariaDB-e-cria%C3%A7%C3%A3o-do-Bando-de-Dados-Radius.#logar-no-mysql)">Objetivo do Documento</a>
       </li>
 </ul>
 1. [Comando para instalação via Ports:](### Comando para instalação via Ports:)
