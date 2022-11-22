@@ -202,26 +202,26 @@ FLUSH PRIVILEGES;
 * Neste exemplo iremos utilizar o editor VI
 
 ### Descomentar as seguintes linhas
-*Obs.:
+* Obs.:
 vi /usr/local/etc/raddb/radiusd.conf
 
-auth = no para auth = yes
+    auth = no para auth = yes
 
-auth_badpass = yes 
-auth_goodpass = no
+    auth_badpass = yes 
+    auth_goodpass = no
 
 * Obs.:
 
 vi /usr/local/etc/raddb/mods-available/sql
 
-dialect = "sqllite"
+    dialect = "sqllite"
 para
-dialect = "mysql"
+    dialect = "mysql"
 
 ### Alterar 
-driver = "rlm_sql_null"
+   driver = "rlm_sql_null"
 para:
-driver = "rlm_sql_mysql"
+   driver = "rlm_sql_mysql"
 
 ### Comentar as seguintes linhas: (Obs: Para freeradius versão 3.19)
 
