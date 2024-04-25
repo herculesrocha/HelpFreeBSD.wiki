@@ -1,4 +1,4 @@
-><h1>Em construção - Ainda em Portugês</h1>
+><h1>Em construção</h1>
 # Sumário
 1. [Instalando MariaDB via Ports](#Instalando-MariaDB-via-Ports)
 2. [Criar Banco de Dados Radius](#Criar-Banco-de-Dados-Radius)
