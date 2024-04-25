@@ -2,11 +2,6 @@
 # Sumário
 1. [Instalando MariaDB via Ports](#Instalando-MariaDB-via-Ports)
 2. [Criar Banco de Dados Radius](#Criar-Banco-de-Dados-Radius)
-3. 
-4. 
-5. 
-6. 
-7. 
 
 **A instalação do Serviço irá ser realizada através do Ports, pois precisamos pensar nos ajustes e configurações específicas que realizaremos.**
 
@@ -241,6 +236,6 @@ para:
         server = "localhost"
         port = 3306
         login = "radius"
-        password = "radpassword" <- # Alterar a senha
+        password = "password" <- # Alterar a senha
 
         read_clients = yes
