@@ -211,7 +211,7 @@ vi /usr/local/etc/raddb/radiusd.conf
 * Obs.:
 ```bash
 vi /usr/local/etc/raddb/mods-available/sql
-´´´
+```
     dialect = "sqllite"
 para
     dialect = "mysql"
