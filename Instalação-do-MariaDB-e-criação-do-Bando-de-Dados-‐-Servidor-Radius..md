@@ -10,19 +10,23 @@
 Utilizando o MariaDB versão 10.3.x (MySQL)
 
 ## Instalando MariaDB via Ports
+```bash
 cd /usr/ports/databases/mariadb103-server/ && make BATCH=yes DISABLE_VULNERABILITIES=yes ALLOW_UNSUPPORTED_SYSTEM=yes FORCE_PKG_REGISTER=yes install clean
-
+```
 ### Verifica status do MySQL:
+```bash
 /usr/local/etc/rc.d/mysql-server status
-
+```
 ### Start o serviço:
+```bash
 /usr/local/etc/rc.d/mysql-server restart
-
+```
 ## Criar Banco de Dados Radius
 * Não iremos tratar dos campos IPv6 como framedipv6address, delegatedipv6prefix e outros.
 ### Logar no Mysql
+```bash
 mysql -p
-
+```
 ### Mudar senha local do acesso ao Mysql
 ```ruby
 SET PASSWORD FOR `root`@`localhost`=PASSWORD('password');
