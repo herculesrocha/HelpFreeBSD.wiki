@@ -181,7 +181,7 @@ CREATE TABLE nas (
 ```
 ### Criar usuário local para comunicação do Banco de Dados
 Obs.: Iremos habilitar acesso local no arquivo /usr/local/etc/raddb/mods-available/sql posteriormente.
-~~~SQL
+
 ```sql
 CREATE USER `radius`@`localhost`;
 FLUSH PRIVILEGES;
@@ -190,26 +190,28 @@ FLUSH PRIVILEGES;
 SHOW GRANTS FOR `radius`@`localhost`;
 SET PASSWORD FOR `radius`@`localhost`=PASSWORD('password');
 FLUSH PRIVILEGES;
-
+```
 ### Restart o serviço
+```bash
  /usr/local/etc/rc.d/mysql-server restart 
-
+```
 ## Configurar arquivos raiusd.conf e sql (mods-available)
 * Neste exemplo iremos utilizar o editor VI
 
 ### Descomentar as seguintes linhas
 * Obs.:
+```bash
 vi /usr/local/etc/raddb/radiusd.conf
-
+```
     auth = no para auth = yes
 
     auth_badpass = yes 
     auth_goodpass = no
 
 * Obs.:
-
+```bash
 vi /usr/local/etc/raddb/mods-available/sql
-
+´´´
     dialect = "sqllite"
 para
     dialect = "mysql"
