@@ -222,7 +222,7 @@ para:
    driver = "rlm_sql_mysql"
 
 ### Comentar as seguintes linhas: (Obs: Para freeradius versão 3.19)
-
+```sql
     tls {
          ca_file = "/etc/ssl/certs/my_ca.crt"
 		 ca_path = "/etc/ssl/certs/"
@@ -234,11 +234,13 @@ para:
 		 tls_check_cert = no
          tls_check_cert_cn = no
     }
-
+```
 ### Descomentar as linhas:
+```sql
         server = "localhost"
         port = 3306
         login = "radius"
         password = "password" <- # Alterar a senha
 
         read_clients = yes
+```
